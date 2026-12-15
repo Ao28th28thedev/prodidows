@@ -24,6 +24,30 @@
                 "y": 0.5
             }
         },
+        "empty-relic": {
+            "frame": {
+                "x": 359,
+                "y": 208,
+                "w": 80,
+                "h": 80
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 80,
+                "h": 80
+            },
+            "sourceSize": {
+                "w": 80,
+                "h": 80
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
         "arena": {
             "frame": {
                 "x": 1697,
