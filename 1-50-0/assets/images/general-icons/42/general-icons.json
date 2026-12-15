@@ -26,18 +26,18 @@
         },
         "empty-relic": {
             "frame": {
-                "x": 1999,
-                "y": 1999,
-                "w": 80,
-                "h": 80
+                "x": 1721,
+                "y": 1957,
+                "w": 57,
+                "h": 56
             },
             "rotated": false,
-            "trimmed": false,
+            "trimmed": true,
             "spriteSourceSize": {
-                "x": 0,
-                "y": 0,
-                "w": 80,
-                "h": 80
+                "x": 12,
+                "y": 12,
+                "w": 57,
+                "h": 56
             },
             "sourceSize": {
                 "w": 80,
