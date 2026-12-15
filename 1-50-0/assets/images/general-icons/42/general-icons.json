@@ -264,6 +264,30 @@
                 "y": 0.5
             }
         },
+        "book-2": {
+            "frame": {
+                "x": 1976,
+                "y": 1966,
+                "w": 71,
+                "h": 80
+            },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": {
+                "x": 8,
+                "y": 0,
+                "w": 71,
+                "h": 80
+            },
+            "sourceSize": {
+                "w": 80,
+                "h": 80
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
         "boots/1": {
             "frame": {
                 "x": 1798,
@@ -21674,7 +21698,7 @@
         }
     },
     "meta": {
-        "app": "undefined",
+        "app": "",
         "version": "1.0",
         "image": "general-icons.png",
         "format": "RGBA5555",
