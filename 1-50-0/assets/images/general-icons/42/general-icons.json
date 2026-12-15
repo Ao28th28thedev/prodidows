@@ -26,8 +26,8 @@
         },
         "empty-relic": {
             "frame": {
-                "x": 359,
-                "y": 208,
+                "x": 1987,
+                "y": 1999,
                 "w": 80,
                 "h": 80
             },
@@ -21674,7 +21674,7 @@
         }
     },
     "meta": {
-        "app": "",
+        "app": "undefined",
         "version": "1.0",
         "image": "general-icons.png",
         "format": "RGBA5555",
