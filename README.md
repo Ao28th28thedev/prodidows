@@ -20,7 +20,7 @@ Don't play the versions that won't work until they work.
 
 # Credits:
 
-Prodidows: XPMUser a.k.a HealingMunch
+Prodidows: UltraThyme42
 
 Peddler's Corner: Daboss7173
 
